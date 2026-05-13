@@ -4,7 +4,7 @@ React + TypeScript + Vite frontend for the **Epiroc EAE Full-Stack Developer Cha
 
 ## Submission links
 
-- **Live app**: _TBD (pending Vercel deploy)_
+- **Live app**: <https://vehicle-dashboard-frontend.vercel.app>
 - **Backend repo**: <https://github.com/nglotova/vehicle-dashboard>
 - **Backend API**: <https://vehicle-dashboard-x68a.onrender.com>
 
